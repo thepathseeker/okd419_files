@@ -1,0 +1,33 @@
+$TTL 1W
+@	IN	SOA	ns1.sophon.virtnet.	root (
+			2025072000	; serial
+			3H		; refresh (3 hours)
+			30M		; retry (30 minutes)
+			2W		; expiry (2 weeks)
+			1W )		; minimum (1 week)
+	IN	NS	ns1.sophon.virtnet.
+	IN	MX 10	smtp.sophon.virtnet.
+;
+;
+ns1.sophon.virtnet.		              IN	A	192.168.119.210
+smtp.sophon.virtnet.		              IN	A	192.168.119.210
+;          
+helper.sophon.virtnet. 		              IN	A	192.168.119.210
+helper.ocp4.sophon.virtnet.	              IN	A	192.168.119.210
+;          
+api.ocp4.sophon.virtnet.		      IN	A	192.168.119.210
+api-int.ocp4.sophon.virtnet.	              IN	A	192.168.119.210 
+;          
+*.apps.ocp4.sophon.virtnet.	              IN	A	192.168.119.210
+okd4-services.ocp4.sophon.virtnet.            IN        A       192.168.119.210
+;
+okd4-bootstrap.ocp4.sophon.virtnet.	      IN	A	192.168.119.200
+;
+okd4-control-plane-1.ocp4.sophon.virtnet.     IN	A	192.168.119.201
+okd4-control-plane-2.ocp4.sophon.virtnet.     IN	A	192.168.119.202
+okd4-control-plane-3.ocp4.sophon.virtnet.     IN	A	192.168.119.203
+;
+okd4-compute-1.ocp4.sophon.virtnet.	      IN	A	192.168.119.204 
+okd4-compute-2.ocp4.sophon.virtnet.	      IN	A	192.168.119.205
+;
+;EOF

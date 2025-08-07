@@ -1,0 +1,9 @@
+zone "sophon.virtnet" {
+    type master;
+    file "/etc/named/zones/db.sophon.virtnet"; # zone file path
+};
+
+zone "119.168.192.in-addr.arpa" {
+    type master;
+    file "/etc/named/zones/db.192.168.119"; # 192.168.119.0/24 subnet 
+};
